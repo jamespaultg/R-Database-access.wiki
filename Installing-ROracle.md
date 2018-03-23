@@ -33,6 +33,8 @@ If it is not present/incorrect path then use the following code to add the PATH 
   `# use the below code to add it`\
   `rtools <- "C:\\Rtools\\bin"`\
   `gcc <- "C:\\Rtools\\gcc-4.6.3\\bin"`\
+  `mingw_32 <- "C:\\Rtools\\mingw_32\\bin"`\
+  `mingw_64 <- "C:\\Rtools\\mingw_64\\bin"`\
   `path <- strsplit(Sys.getenv("PATH"), ";")[[1]]`\
   `new_path <- c(rtools, gcc, path)`\
   `new_path <- new_path[!duplicated(tolower(new_path))]`\
