@@ -36,7 +36,7 @@ If it is not present/incorrect path then use the following code to add the PATH 
   `path <- strsplit(Sys.getenv("PATH"), ";")[[1]]`\
   `new_path <- c(rtools, gcc, path)`\
   `new_path <- new_path[!duplicated(tolower(new_path))]`\
-  `Sys.setenv(PATH = ' \paste(new_path, collapse = ";"))`\
+  `Sys.setenv(PATH = paste(new_path, collapse = ";"))`
 
 ____
 4. ## In R ensure that **DBI** package is installed
