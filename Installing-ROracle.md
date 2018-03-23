@@ -44,7 +44,7 @@ ____
 ____
 5. ## Finally you are now ready to install **ROracle**
 
-``install.packages("ROracle")``
+``install.packages("ROracle",type = 'source')``
 
 ____
 If you still face errors consult CRAN or this page http://nevilleandrade.blogspot.co.uk/2015/03/installing-and-using-roracle-in-r.html
