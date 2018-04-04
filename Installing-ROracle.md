@@ -1,5 +1,11 @@
 After facing many issues installing ROracle, so summarizing the steps here that finally worked for me. Could be of use to someone
 
+Install from ROracle **BINARY** file (the easiest option)
+reference\
+https://gist.github.com/jgilfillan/7b0281067ed9feb4a71c\
+https://stackoverflow.com/questions/18046324/how-to-install-roracle-package-on-windows-7
+
+Install from ROracle **SOURCE** file
 1. ## Ensure that **Oracle client** is installed
 How to check: - you can check if the following folders are available(based on oracle version, your path might be slightly different)\
 `"C:\\oracle64\\product\\11.2.0\\client_1\\oci\\include"`\
