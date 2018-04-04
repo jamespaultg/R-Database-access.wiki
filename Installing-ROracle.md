@@ -5,8 +5,7 @@ reference\
 https://gist.github.com/jgilfillan/7b0281067ed9feb4a71c\
 https://stackoverflow.com/questions/18046324/how-to-install-roracle-package-on-windows-7
 ____
-____
-____
+
 
 Install from ROracle **SOURCE** file
 1. ## Ensure that **Oracle client** is installed
