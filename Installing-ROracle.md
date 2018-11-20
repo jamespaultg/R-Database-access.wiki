@@ -5,7 +5,7 @@ Download binary from oracle: http://www.oracle.com/technetwork/database/database
 
 The run the following command in r, substituting the file path:
 
-`setwd('xxxxx')   # set to path of download `
+`setwd('xxxxx')   # set to path of download `\
 `install.packages('ROracle_1.2-1.zip', repos = NULL) `
 
 reference\
