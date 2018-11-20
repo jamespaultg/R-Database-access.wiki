@@ -1,8 +1,14 @@
 After facing many issues installing ROracle, so summarizing the steps here that finally worked for me. Could be of use to someone
 
 # Install from ROracle **BINARY** file (the easiest option) #
+Download binary from oracle: http://www.oracle.com/technetwork/database/database-technologies/r/roracle/downloads/index.html
+
+The run the following command in r, substituting the file path:
+
+`setwd('xxxxx')   # set to path of download `
+`install.packages('ROracle_1.2-1.zip', repos = NULL) `
+
 reference\
-https://gist.github.com/jgilfillan/7b0281067ed9feb4a71c\
 https://stackoverflow.com/questions/18046324/how-to-install-roracle-package-on-windows-7
 ____
 
